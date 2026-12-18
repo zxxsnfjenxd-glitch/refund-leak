@@ -1,0 +1,5 @@
+date,order_id,type,amount,currency,sku,reason,returned,customer
+2026-11-01,B2001,sale,120.00,USD,SHOE-42,,,alice@example.com
+2026-11-02,B2002,sale,80.00,USD,HAT-01,,,bob@example.com
+2026-11-03,B2003,sale,450.00,USD,BAG-09,,,carol@example.com
+2026-11-05,B2002,refund,10.00,USD,HAT-01,partial goodwill,yes,bob@example.com

@@ -1,0 +1,11 @@
+date,order_id,type,amount,currency,sku,reason,returned,customer
+2026-11-01,A1001,sale,120.00,USD,SHOE-42,,,alice@example.com
+2026-11-03,A1001,refund,120.00,USD,SHOE-42,wrong size,yes,alice@example.com
+2026-11-20,A1001,chargeback,120.00,USD,SHOE-42,,,alice@example.com
+2026-11-02,A1002,sale,80.00,USD,HAT-01,,,bob@example.com
+2026-11-04,A1002,refund,80.00,USD,HAT-01,damaged,yes,bob@example.com
+2026-11-05,A1002,refund,80.00,USD,HAT-01,damaged,yes,bob@example.com
+2026-11-06,A1003,sale,450.00,USD,BAG-09,,,carol@example.com
+2026-11-07,A1003,refund,450.00,USD,BAG-09,changed mind,no,carol@example.com
+2026-11-08,A9999,refund,60.00,USD,???,,yes,dan@example.com
+2026-11-09,A1004,sale,2000.00,USD,COAT-7,,,erin@example.com
